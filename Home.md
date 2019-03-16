@@ -1,6 +1,5 @@
 Welcome to the huacho wiki!
 
-...................................................................
 `The nodev mount option specifies that the filesystem cannot contain special devices: This is a security precaution. You don't want a user world-accessible filesystem like this to have the potential for the creation of character devices or access to random device hardware.`
 
 
